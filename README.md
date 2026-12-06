@@ -132,6 +132,7 @@
 | [3904-smallest-stable-index-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -395,6 +396,7 @@
 | [3665-twisted-mirror-path-count](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -733,6 +735,7 @@
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Simulation
 |  |
 | ------- |
