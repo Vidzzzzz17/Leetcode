@@ -287,6 +287,7 @@
 | [1044-longest-duplicate-substring](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1044-longest-duplicate-substring) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1286-iterator-for-combination](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1286-iterator-for-combination) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -333,6 +334,7 @@
 | [0113-path-sum-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0113-path-sum-ii) |
 | [0131-palindrome-partitioning](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0131-palindrome-partitioning) |
 | [0301-remove-invalid-parentheses](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0301-remove-invalid-parentheses) |
+| [1286-iterator-for-combination](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1286-iterator-for-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Linked List
 |  |
@@ -1194,6 +1196,7 @@
 | [0155-min-stack](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0173-binary-search-tree-iterator) |
 | [0341-flatten-nested-list-iterator](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0341-flatten-nested-list-iterator) |
+| [1286-iterator-for-combination](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1286-iterator-for-combination) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -1215,4 +1218,5 @@
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0173-binary-search-tree-iterator) |
 | [0341-flatten-nested-list-iterator](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0341-flatten-nested-list-iterator) |
+| [1286-iterator-for-combination](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1286-iterator-for-combination) |
 <!---LeetCode Topics End-->
