@@ -71,6 +71,7 @@
 | [0528-random-pick-with-weight](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0528-random-pick-with-weight) |
 | [0561-array-partition](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0561-array-partition) |
 | [0692-top-k-frequent-words](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0692-top-k-frequent-words) |
+| [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
 | [0805-split-array-with-same-average](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0805-split-array-with-same-average) |
 | [0835-image-overlap](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0835-image-overlap) |
 | [0850-rectangle-area-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0850-rectangle-area-ii) |
@@ -187,6 +188,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0561-array-partition](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0561-array-partition) |
 | [0692-top-k-frequent-words](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0692-top-k-frequent-words) |
+| [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
 | [0912-sort-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0973-k-closest-points-to-origin) |
 | [1051-height-checker](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1051-height-checker) |
@@ -233,6 +235,7 @@
 | [0519-random-flip-matrix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0523-continuous-subarray-sum) |
 | [0692-top-k-frequent-words](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0692-top-k-frequent-words) |
+| [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
 | [0805-split-array-with-same-average](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0805-split-array-with-same-average) |
 | [1036-escape-a-large-maze](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1036-escape-a-large-maze) |
 | [1386-cinema-seat-allocation](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1386-cinema-seat-allocation) |
@@ -510,6 +513,7 @@
 | [0519-random-flip-matrix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0519-random-flip-matrix) |
 | [0523-continuous-subarray-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0523-continuous-subarray-sum) |
 | [0528-random-pick-with-weight](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0528-random-pick-with-weight) |
+| [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
 | [0805-split-array-with-same-average](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0805-split-array-with-same-average) |
 | [0808-soup-servings](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0808-soup-servings) |
 | [0836-rectangle-overlap](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0836-rectangle-overlap) |
@@ -644,6 +648,7 @@
 | [0287-find-the-duplicate-number](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0287-find-the-duplicate-number) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0528-random-pick-with-weight](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0528-random-pick-with-weight) |
+| [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
 | [1044-longest-duplicate-substring](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1044-longest-duplicate-substring) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -1048,6 +1053,7 @@
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0519-random-flip-matrix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0519-random-flip-matrix) |
 | [0528-random-pick-with-weight](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0528-random-pick-with-weight) |
+| [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
