@@ -367,6 +367,7 @@
 | [0146-lru-cache](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0160-intersection-of-two-linked-lists) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Dynamic Programming
 |  |
@@ -680,6 +681,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0145-binary-tree-postorder-traversal) |
 | [0332-reconstruct-itinerary](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0332-reconstruct-itinerary) |
 | [0341-flatten-nested-list-iterator](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0341-flatten-nested-list-iterator) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0753-cracking-the-safe](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0753-cracking-the-safe) |
 | [1036-escape-a-large-maze](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1036-escape-a-large-maze) |
 | [1192-critical-connections-in-a-network](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1192-critical-connections-in-a-network) |
@@ -1226,6 +1228,7 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0146-lru-cache) |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Euclidean Algorithm
 |  |
 | ------- |
