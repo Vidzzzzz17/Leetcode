@@ -72,6 +72,7 @@
 | [0561-array-partition](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0561-array-partition) |
 | [0692-top-k-frequent-words](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0692-top-k-frequent-words) |
 | [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [0805-split-array-with-same-average](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0805-split-array-with-same-average) |
 | [0835-image-overlap](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0835-image-overlap) |
 | [0843-guess-the-word](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0843-guess-the-word) |
@@ -469,6 +470,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0215-kth-largest-element-in-an-array) |
 | [0332-reconstruct-itinerary](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0332-reconstruct-itinerary) |
 | [0692-top-k-frequent-words](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0692-top-k-frequent-words) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [0912-sort-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0973-k-closest-points-to-origin) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -593,6 +595,7 @@
 | ------- |
 | [0292-nim-game](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0486-predict-the-winner) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [0843-guess-the-word](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0843-guess-the-word) |
 | [0877-stone-game](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1140-stone-game-ii) |
@@ -660,6 +663,7 @@
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0528-random-pick-with-weight](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0528-random-pick-with-weight) |
 | [0710-random-pick-with-blacklist](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0710-random-pick-with-blacklist) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [1044-longest-duplicate-substring](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1044-longest-duplicate-substring) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -690,6 +694,7 @@
 | [0341-flatten-nested-list-iterator](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0341-flatten-nested-list-iterator) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0753-cracking-the-safe](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0753-cracking-the-safe) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [1036-escape-a-large-maze](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1036-escape-a-large-maze) |
 | [1192-critical-connections-in-a-network](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1192-critical-connections-in-a-network) |
 | [1267-count-servers-that-communicate](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1267-count-servers-that-communicate) |
@@ -711,6 +716,7 @@
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0301-remove-invalid-parentheses) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [1036-escape-a-large-maze](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1036-escape-a-large-maze) |
 | [1267-count-servers-that-communicate](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1267-count-servers-that-communicate) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
@@ -742,6 +748,7 @@
 | [0074-search-a-2d-matrix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0085-maximal-rectangle) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0835-image-overlap) |
 | [1267-count-servers-that-communicate](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1267-count-servers-that-communicate) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
@@ -938,6 +945,7 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0128-longest-consecutive-sequence) |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [1267-count-servers-that-communicate](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1267-count-servers-that-communicate) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1265,4 +1273,8 @@
 |  |
 | ------- |
 | [0843-guess-the-word](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0843-guess-the-word) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
