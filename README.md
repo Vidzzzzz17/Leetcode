@@ -94,6 +94,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1686-stone-game-vi](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [1755-closest-subsequence-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1755-closest-subsequence-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1851-minimum-interval-to-include-each-query) |
@@ -421,6 +422,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1690-stone-game-vii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [1755-closest-subsequence-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1755-closest-subsequence-sum) |
 | [1872-stone-game-viii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1872-stone-game-viii) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -546,6 +548,7 @@
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1686-stone-game-vi](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2029-stone-game-ix) |
@@ -612,6 +615,7 @@
 | [1510-stone-game-iv](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2029-stone-game-ix) |
 ## Game Theory
@@ -626,6 +630,7 @@
 | [1510-stone-game-iv](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1872-stone-game-viii) |
 | [1927-sum-game](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2029-stone-game-ix) |
@@ -639,6 +644,7 @@
 | [1510-stone-game-iv](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1690-stone-game-vii) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [1872-stone-game-viii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2029-stone-game-ix) |
 ## Stack
@@ -749,6 +755,7 @@
 | [0913-cat-and-mouse](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0913-cat-and-mouse) |
 | [1192-critical-connections-in-a-network](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1192-critical-connections-in-a-network) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [2097-valid-arrangement-of-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3310-remove-methods-from-project) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
@@ -771,6 +778,7 @@
 | [0835-image-overlap](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0835-image-overlap) |
 | [1267-count-servers-that-communicate](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1267-count-servers-that-communicate) |
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1992-find-all-groups-of-farmland) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -1056,6 +1064,7 @@
 | ------- |
 | [0913-cat-and-mouse](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0913-cat-and-mouse) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 ## Fermat's Little Theorem
 |  |
 | ------- |
@@ -1302,4 +1311,5 @@
 |  |
 | ------- |
 | [0913-cat-and-mouse](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0913-cat-and-mouse) |
+| [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
 <!---LeetCode Topics End-->
