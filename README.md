@@ -156,6 +156,7 @@
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -488,6 +489,7 @@
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -520,6 +522,7 @@
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -920,6 +923,7 @@
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3904-smallest-stable-index-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -999,6 +1003,7 @@
 | [3525-find-x-value-of-array-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3525-find-x-value-of-array-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Ordered Set
 |  |
 | ------- |
@@ -1114,6 +1119,7 @@
 | [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [4011-count-subarrays-with-even-odd-ratio-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/4011-count-subarrays-with-even-odd-ratio-i) |
 ## Memoization
 |  |
 | ------- |
