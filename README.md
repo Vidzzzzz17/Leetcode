@@ -146,6 +146,7 @@
 | [3731-find-missing-elements](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -272,6 +273,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3934-smallest-unique-subarray](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
@@ -485,6 +487,7 @@
 | [2343-query-kth-smallest-trimmed-number](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2343-query-kth-smallest-trimmed-number) |
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -516,6 +519,7 @@
 | [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [2426-number-of-pairs-satisfying-inequality](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -914,6 +918,7 @@
 | [2256-minimum-average-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3364-minimum-positive-sum-subarray) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3904-smallest-stable-index-ii) |
 ## Rolling Hash
 |  |
@@ -993,6 +998,7 @@
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3525-find-x-value-of-array-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3525-find-x-value-of-array-ii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Ordered Set
 |  |
 | ------- |
