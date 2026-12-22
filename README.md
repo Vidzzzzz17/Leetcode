@@ -94,6 +94,7 @@
 | [1568-minimum-number-of-days-to-disconnect-island](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1568-minimum-number-of-days-to-disconnect-island) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1686-stone-game-vi](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1690-stone-game-vii) |
@@ -474,6 +475,7 @@
 | [0912-sort-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0973-k-closest-points-to-origin) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2343-query-kth-smallest-trimmed-number) |
 ## Heap (Priority Queue)
@@ -503,6 +505,7 @@
 | [0327-count-of-range-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0912-sort-an-array) |
+| [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -702,6 +705,7 @@
 | [0778-swim-in-rising-water](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0778-swim-in-rising-water) |
 | [1044-longest-duplicate-substring](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1044-longest-duplicate-substring) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -967,6 +971,7 @@
 | [0327-count-of-range-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0493-reverse-pairs) |
 | [0850-rectangle-area-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0850-rectangle-area-ii) |
+| [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -981,6 +986,7 @@
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0850-rectangle-area-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0850-rectangle-area-ii) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Range Minimum/Maximum Query
@@ -1079,6 +1085,7 @@
 | [0315-count-of-smaller-numbers-after-self](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0493-reverse-pairs) |
+| [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Memoization
 |  |
