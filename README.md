@@ -111,6 +111,7 @@
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2097-valid-arrangement-of-pairs) |
+| [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -477,6 +478,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2343-query-kth-smallest-trimmed-number) |
 ## Heap (Priority Queue)
 |  |
@@ -506,6 +508,7 @@
 | [0493-reverse-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0912-sort-an-array) |
 | [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
+| [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 ## Tournament Sort
 |  |
 | ------- |
@@ -709,6 +712,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1851-minimum-interval-to-include-each-query](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1851-minimum-interval-to-include-each-query) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
@@ -972,6 +976,7 @@
 | [0493-reverse-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0493-reverse-pairs) |
 | [0850-rectangle-area-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0850-rectangle-area-ii) |
 | [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
+| [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -988,6 +993,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Range Minimum/Maximum Query
 |  |
@@ -1086,6 +1092,7 @@
 | [0327-count-of-range-sum](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/0493-reverse-pairs) |
 | [1649-create-sorted-array-through-instructions](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1649-create-sorted-array-through-instructions) |
+| [2179-count-good-triplets-in-an-array](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2179-count-good-triplets-in-an-array) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Memoization
 |  |
