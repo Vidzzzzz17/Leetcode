@@ -147,6 +147,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -225,6 +226,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
@@ -277,6 +279,7 @@
 | [3731-find-missing-elements](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3739-count-subarrays-with-majority-element-ii) |
+| [3842-toggle-light-bulbs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
@@ -876,6 +879,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
