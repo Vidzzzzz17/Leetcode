@@ -804,6 +804,7 @@
 | [1192-critical-connections-in-a-network](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1192-critical-connections-in-a-network) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1728-cat-and-mouse-ii](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1728-cat-and-mouse-ii) |
+| [2076-process-restricted-friend-requests](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3310-remove-methods-from-project) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
@@ -1049,6 +1050,7 @@
 | [1267-count-servers-that-communicate](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1267-count-servers-that-communicate) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/viditpvttttt/desktop-tutorial/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/viditpvttttt/desktop-tutorial/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/viditpvttttt/desktop-tutorial/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
 ## Tree
